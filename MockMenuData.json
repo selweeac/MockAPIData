@@ -1,4 +1,4 @@
-{
+[{
     "statusCode": 0,
     "data": {
         "statusMessage": "done successfully",
@@ -13833,4 +13833,865 @@
     "sid": "pvp5ffa50c0-c3aa-4b34-a993-8bf172967",
     "deviceId": "1f900a9d-ee27-d8ff-7ee2-12e7161d7d71",
     "csrfToken": "AQ24epbb33d8-LWwYVjo-1m4VmH05VU2Y6Ow0eR0"
-}
+},
+{
+  "statusCode": 0,
+  "data": {
+    "statusMessage": "SUCCESS",
+    "cards": [
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.RestaurantInfo",
+            "restaurant": {
+              "id": "43836",
+              "name": "McDonald's",
+              "city": "Mumbai",
+              "area": "Ashok Nagar",
+              "cloudinaryImageId": "bb7ae131544c7d37e10fc5faf76f09d6",
+              "locality": "Ashok Nagar",
+              "areaName": "Ashok Nagar",
+              "costForTwo": "₹400 for two",
+              "cuisines": ["Burgers", "Beverages", "Cafe", "Desserts"],
+              "avgRating": 4.4,
+              "avgRatingString": "4.4",
+              "totalRatingsString": "10K+ ratings",
+              "promoted": false,
+              "adTrackingId": "",
+              "feeDetails": {
+                "restaurantId": "43836",
+                "fees": [
+                  {
+                    "name": "BASE_DISTANCE",
+                    "fee": 3700
+                  },
+                  {
+                    "name": "BASE_TIME"
+                  }
+                ],
+                "totalFee": 3700
+              },
+              "parentId": "233",
+              "sla": {
+                "deliveryTime": 26,
+                "lastMileTravel": 2.2,
+                "serviceability": "SERVICEABLE",
+                "slaString": "26 mins",
+                "lastMileTravelString": "2.2 km",
+                "iconType": "ICON_TYPE_EMPTY"
+              },
+              "availability": {
+                "nextCloseTime": "2024-01-15 23:00:00",
+                "opened": true
+              },
+              "badges": {},
+              "isOpen": true,
+              "type": "F",
+              "badgesV2": {},
+              "aggregatedDiscountInfoV3": {
+                "header": "₹100 OFF",
+                "subHeader": "ABOVE ₹249",
+                "discountTag": "FLAT DEAL"
+              },
+              "address": "Shop No. 45, Ground Floor, Ashok Nagar, Mumbai",
+              "contact": "1800-123-4567",
+              "deliveryFee": "₹37",
+              "minimumOrder": "₹249",
+              "paymentMethods": ["Cash", "Card", "UPI"],
+              "outlet": "Ashok Nagar",
+              "operatingHours": "8:00 AM - 11:00 PM",
+              "features": {
+                "delivery": true,
+                "takeaway": true,
+                "dining": false
+              },
+              "restaurantServiceability": "SERVICEABLE",
+              "restaurantNudgeInfo": {},
+              "meanRating": 4.4,
+              "latLong": "12.9716,77.5946"
+            }
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuVegFilterAndSortFilter",
+            "vegOnlyFilter": {
+              "title": "Veg Only"
+            },
+            "nonVegFilter": {},
+            "sortFilters": {
+              "default": "RELEVANCE",
+              "sortOptions": [
+                {
+                  "value": "RELEVANCE",
+                  "text": "Relevance"
+                },
+                {
+                  "value": "DELIVERY_TIME",
+                  "text": "Delivery Time"
+                },
+                {
+                  "value": "RATING",
+                  "text": "Rating"
+                },
+                {
+                  "value": "COST_FOR_TWO",
+                  "text": "Cost: Low to High"
+                },
+                {
+                  "value": "COST_FOR_TWO_DESC",
+                  "text": "Cost: High to Low"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.RestaurantMenuWidget",
+            "groupedCard": {
+              "cardGroupMap": {
+                "REGULAR": {
+                  "cards": [
+                    {
+                      "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuCarousel",
+                        "title": "Top Picks",
+                        "carousel": [
+                          {
+                            "type": "MENU_ITEM",
+                            "menuItem": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "1001",
+                              "name": "McAloo Tikki Burger",
+                              "category": "Burgers",
+                              "description": "Aloo tikki with tomato mayo, served in a sesame bun",
+                              "imageId": "rng/md/carousel/production/wm6tkwipen3r5ayjtxpt",
+                              "inStock": true,
+                              "isVeg": true,
+                              "price": 8900,
+                              "defaultPrice": 8900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.3",
+                                  "ratingCount": "1.2K+ ratings",
+                                  "ratingCountV2": "1200"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "type": "MENU_ITEM",
+                            "menuItem": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "1002",
+                              "name": "McSpicy Chicken Burger",
+                              "category": "Burgers",
+                              "description": "Crispy chicken patty with spicy mayo",
+                              "imageId": "rng/md/carousel/production/tjbsub7axba5br2gkpks",
+                              "inStock": true,
+                              "isVeg": false,
+                              "price": 14900,
+                              "defaultPrice": 14900,
+                              "variants": {},
+                              "variantsV2": {},
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.5",
+                                  "ratingCount": "2K+ ratings",
+                                  "ratingCountV2": "2000"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuCategory",
+                        "title": "Burgers & Wraps",
+                        "itemCards": [
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "1001",
+                              "name": "McAloo Tikki Burger",
+                              "category": "Burgers",
+                              "description": "Aloo tikki with tomato mayo, served in a sesame bun",
+                              "imageId": "rng/md/carousel/production/wm6tkwipen3r5ayjtxpt",
+                              "inStock": true,
+                              "isVeg": true,
+                              "price": 8900,
+                              "defaultPrice": 8900,
+                              "variants": {
+                                "variantGroups": [
+                                  {
+                                    "groupId": "1001",
+                                    "name": "Add Cheese?",
+                                    "variations": [
+                                      {
+                                        "name": "Add Cheese Slice",
+                                        "price": 2000,
+                                        "default": 0,
+                                        "id": "10011"
+                                      },
+                                      {
+                                        "name": "No Cheese",
+                                        "price": 0,
+                                        "default": 1,
+                                        "id": "10012"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              "variantsV2": {
+                                "variantGroups": [
+                                  {
+                                    "groupId": "1001",
+                                    "name": "Add Cheese?",
+                                    "variations": [
+                                      {
+                                        "name": "Add Cheese Slice",
+                                        "price": 2000,
+                                        "default": 0,
+                                        "id": "10011"
+                                      },
+                                      {
+                                        "name": "No Cheese",
+                                        "price": 0,
+                                        "default": 1,
+                                        "id": "10012"
+                                      }
+                                    ]
+                                  }
+                                ],
+                                "pricingModels": [
+                                  {
+                                    "price": 8900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "addons": [
+                                {
+                                  "groupId": "addon1",
+                                  "groupName": "Extra Toppings",
+                                  "choices": [
+                                    {
+                                      "id": "ext1",
+                                      "name": "Extra Cheese",
+                                      "price": 2000,
+                                      "inStock": true,
+                                      "isVeg": true
+                                    },
+                                    {
+                                      "id": "ext2",
+                                      "name": "Extra Patty",
+                                      "price": 3000,
+                                      "inStock": true,
+                                      "isVeg": true
+                                    }
+                                  ],
+                                  "maxAddons": 2
+                                }
+                              ],
+                              "itemAttribute": {
+                                "vegClassifier": "VEG",
+                                "spiceLevel": "MILD"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [
+                                {
+                                  "title": "Bestseller",
+                                  "subTitle": "",
+                                  "textColor": "#FF0000",
+                                  "backgroundColor": "#FFE5E5"
+                                }
+                              ],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.3",
+                                  "ratingCount": "1.2K+ ratings",
+                                  "ratingCountV2": "1200"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "1002",
+                              "name": "McSpicy Chicken Burger",
+                              "category": "Burgers",
+                              "description": "Crispy chicken patty with spicy mayo, lettuce",
+                              "imageId": "rng/md/carousel/production/tjbsub7axba5br2gkpks",
+                              "inStock": true,
+                              "isVeg": false,
+                              "price": 14900,
+                              "defaultPrice": 14900,
+                              "variants": {},
+                              "variantsV2": {
+                                "pricingModels": [
+                                  {
+                                    "price": 14900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "addons": [
+                                {
+                                  "groupId": "addon2",
+                                  "groupName": "Extra Toppings",
+                                  "choices": [
+                                    {
+                                      "id": "ext3",
+                                      "name": "Extra Cheese",
+                                      "price": 2000,
+                                      "inStock": true,
+                                      "isVeg": true
+                                    }
+                                  ],
+                                  "maxAddons": 1
+                                }
+                              ],
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG",
+                                "spiceLevel": "SPICY"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [
+                                {
+                                  "title": "Chef's Special",
+                                  "subTitle": "",
+                                  "textColor": "#FF8C00",
+                                  "backgroundColor": "#FFF3E0"
+                                }
+                              ],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.5",
+                                  "ratingCount": "2K+ ratings",
+                                  "ratingCountV2": "2000"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "1003",
+                              "name": "McChicken Burger",
+                              "category": "Burgers",
+                              "description": "Classic chicken burger with mayo",
+                              "imageId": "rng/md/carousel/production/fsh1tlhxgdle6fqldwdu",
+                              "inStock": true,
+                              "isVeg": false,
+                              "price": 11900,
+                              "defaultPrice": 11900,
+                              "variants": {},
+                              "variantsV2": {
+                                "pricingModels": [
+                                  {
+                                    "price": 11900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.2",
+                                  "ratingCount": "1.5K+ ratings",
+                                  "ratingCountV2": "1500"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "1004",
+                              "name": "McEgg Burger",
+                              "category": "Burgers",
+                              "description": "Egg patty with mayo, lettuce",
+                              "imageId": "rng/md/carousel/production/mpbtjb2rjhvfywv3b3bq",
+                              "inStock": true,
+                              "isVeg": false,
+                              "price": 9900,
+                              "defaultPrice": 9900,
+                              "variants": {},
+                              "variantsV2": {
+                                "pricingModels": [
+                                  {
+                                    "price": 9900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "itemAttribute": {
+                                "vegClassifier": "EGG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.1",
+                                  "ratingCount": "800+ ratings",
+                                  "ratingCountV2": "800"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuCategory",
+                        "title": "Happy Meals",
+                        "itemCards": [
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "2001",
+                              "name": "Happy Meal Burger",
+                              "category": "Happy Meals",
+                              "description": "Mini burger with fries and a toy",
+                              "imageId": "rng/md/carousel/production/dwmr2vvvntufz6gffj7n",
+                              "inStock": true,
+                              "isVeg": true,
+                              "price": 24900,
+                              "defaultPrice": 24900,
+                              "variants": {},
+                              "variantsV2": {
+                                "pricingModels": [
+                                  {
+                                    "price": 24900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [
+                                {
+                                  "title": "Kids Special",
+                                  "subTitle": "",
+                                  "textColor": "#FF69B4",
+                                  "backgroundColor": "#FFF0F5"
+                                }
+                              ],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.6",
+                                  "ratingCount": "500+ ratings",
+                                  "ratingCountV2": "500"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuCategory",
+                        "title": "Fries & Sides",
+                        "itemCards": [
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "3001",
+                              "name": "Medium Fries",
+                              "category": "Fries",
+                              "description": "Crispy golden fries",
+                              "imageId": "rng/md/carousel/production/q8v9fqhjkgjegqnrsrzb",
+                              "inStock": true,
+                              "isVeg": true,
+                              "price": 9900,
+                              "defaultPrice": 9900,
+                              "variants": {},
+                              "variantsV2": {
+                                "pricingModels": [
+                                  {
+                                    "price": 9900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.4",
+                                  "ratingCount": "3K+ ratings",
+                                  "ratingCountV2": "3000"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "3002",
+                              "name": "Large Fries",
+                              "category": "Fries",
+                              "description": "Large portion of crispy fries",
+                              "imageId": "rng/md/carousel/production/riuzn8pix8wty4u2s2ip",
+                              "inStock": true,
+                              "isVeg": true,
+                              "price": 13900,
+                              "defaultPrice": 13900,
+                              "variants": {},
+                              "variantsV2": {
+                                "pricingModels": [
+                                  {
+                                    "price": 13900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.5",
+                                  "ratingCount": "2K+ ratings",
+                                  "ratingCountV2": "2000"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "3003",
+                              "name": "Chicken Nuggets (6 pcs)",
+                              "category": "Sides",
+                              "description": "Crispy chicken nuggets",
+                              "imageId": "rng/md/carousel/production/azppx6rwhgurjztr8j9w",
+                              "inStock": true,
+                              "isVeg": false,
+                              "price": 16900,
+                              "defaultPrice": 16900,
+                              "variants": {},
+                              "variantsV2": {
+                                "pricingModels": [
+                                  {
+                                    "price": 16900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "itemAttribute": {
+                                "vegClassifier": "NONVEG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.7",
+                                  "ratingCount": "4K+ ratings",
+                                  "ratingCountV2": "4000"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuCategory",
+                        "title": "Beverages",
+                        "itemCards": [
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "4001",
+                              "name": "Coca-Cola (Medium)",
+                              "category": "Beverages",
+                              "description": "Chilled Coca-Cola",
+                              "imageId": "rng/md/carousel/production/pydoavqeqhhiqjj2t1gi",
+                              "inStock": true,
+                              "isVeg": true,
+                              "price": 5900,
+                              "defaultPrice": 5900,
+                              "variants": {},
+                              "variantsV2": {
+                                "pricingModels": [
+                                  {
+                                    "price": 5900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.3",
+                                  "ratingCount": "1K+ ratings",
+                                  "ratingCountV2": "1000"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "4002",
+                              "name": "McDonald's Cold Coffee",
+                              "category": "Beverages",
+                              "description": "Chilled coffee with ice cream",
+                              "imageId": "rng/md/carousel/production/nkifktmx2a2q4tgixqro",
+                              "inStock": true,
+                              "isVeg": true,
+                              "price": 12900,
+                              "defaultPrice": 12900,
+                              "variants": {},
+                              "variantsV2": {
+                                "pricingModels": [
+                                  {
+                                    "price": 12900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [
+                                {
+                                  "title": "Signature",
+                                  "subTitle": "",
+                                  "textColor": "#8B4513",
+                                  "backgroundColor": "#F4E4D4"
+                                }
+                              ],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.6",
+                                  "ratingCount": "800+ ratings",
+                                  "ratingCountV2": "800"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "4003",
+                              "name": "Oreo Shake",
+                              "category": "Beverages",
+                              "description": "Creamy Oreo milkshake",
+                              "imageId": "rng/md/carousel/production/w2ehffxzei2n4slsckn5",
+                              "inStock": true,
+                              "isVeg": true,
+                              "price": 14900,
+                              "defaultPrice": 14900,
+                              "variants": {},
+                              "variantsV2": {
+                                "pricingModels": [
+                                  {
+                                    "price": 14900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.8",
+                                  "ratingCount": "600+ ratings",
+                                  "ratingCountV2": "600"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuCategory",
+                        "title": "Desserts",
+                        "itemCards": [
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "5001",
+                              "name": "Hot Fudge Brownie",
+                              "category": "Desserts",
+                              "description": "Warm brownie with hot fudge",
+                              "imageId": "rng/md/carousel/production/jyisda8trz8f1agb7d9g",
+                              "inStock": true,
+                              "isVeg": true,
+                              "price": 11900,
+                              "defaultPrice": 11900,
+                              "variants": {},
+                              "variantsV2": {
+                                "pricingModels": [
+                                  {
+                                    "price": 11900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [
+                                {
+                                  "title": "Most Popular",
+                                  "subTitle": "",
+                                  "textColor": "#FF4500",
+                                  "backgroundColor": "#FFE4E1"
+                                }
+                              ],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.9",
+                                  "ratingCount": "2.5K+ ratings",
+                                  "ratingCountV2": "2500"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "card": {
+                              "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.MenuItem",
+                              "id": "5002",
+                              "name": "McFlurry Oreo",
+                              "category": "Desserts",
+                              "description": "Soft serve ice cream with Oreo pieces",
+                              "imageId": "rng/md/carousel/production/gmdfqfjvxrlrreylmfrn",
+                              "inStock": true,
+                              "isVeg": true,
+                              "price": 13900,
+                              "defaultPrice": 13900,
+                              "variants": {},
+                              "variantsV2": {
+                                "pricingModels": [
+                                  {
+                                    "price": 13900,
+                                    "addonCombinations": []
+                                  }
+                                ]
+                              },
+                              "itemAttribute": {
+                                "vegClassifier": "VEG"
+                              },
+                              "ribbon": {},
+                              "showImage": true,
+                              "offerTags": [],
+                              "itemBadge": {},
+                              "badgesV2": {},
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.7",
+                                  "ratingCount": "3K+ ratings",
+                                  "ratingCountV2": "3000"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "firstOffsetRequest": true
+  },
+  "tid": "e5b0b3d1-2c5b-4c3a-9e5f-8e8d7c6b5a4f",
+  "sid": "bqsbi3b3-2c5b-4c3a-9e5f-8e8d7c6b5a4f",
+  "deviceId": "bqsbi3b3-2c5b-4c3a-9e5f-8e8d7c6b5a4f",
+  "csrfToken": "yZy8vNqLpRkMsTjX"
+}]
